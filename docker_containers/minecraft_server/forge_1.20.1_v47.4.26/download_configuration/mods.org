@@ -242,6 +242,33 @@
 * Brewin' And Chewin'
  - [[https://modrinth.com/mod/brewin-and-chewin][modrinth_modpage]]
  - [[https://cdn.modrinth.com/data/hIu9KJTT/versions/9myDFPCD/BrewinAndChewin-1.20.1-3.2.1.jar][modrinth_download_link]]
+* Rustic Delight
+ - [[https://modrinth.com/mod/rustic-delight][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/foa4fGIH/versions/z29Gd3ec/rusticdelight-forge-1.20.1-1.7.0.jar][modrinth_download_link]]
+* Delightful
+ - [[https://modrinth.com/mod/delightful][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/JtSnhtNJ/versions/HbEQIqIu/Delightful-1.20.1-3.8.1.jar][modrinth_download_link]]
+* Ocean's Delight
+ - [[https://modrinth.com/mod/oceans-delight][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/DGiq4ZSW/versions/9jLLNENb/oceansdelight-1.0.2-1.20.jar][modrinth_download_link]]
+* Vintage Delight
+ - [[https://modrinth.com/mod/vintage-delight][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/T7XZLHGD/versions/q8Ght7Bo/vintagedelight-0.1.6.jar][modrinth_download_link]]
+* Farmer's Respite
+ - [[https://modrinth.com/mod/farmers-respite][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/fasdaXH5/versions/kucmCxP0/farmersrespite-1.20.1-2.1.2.jar][modrinth_download_link]]
+* Trail&Tales Delight
+ - [[https://modrinth.com/mod/trailtales-delight][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/Koee7vhY/versions/iQKnMv4N/%5B1.3support%5Dtrailandtales_delight-2.4-all.jar][modrinth_download_link]]
+* Display Delight
+ - [[https://modrinth.com/mod/display-delight][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/yXepZhp8/versions/fbMqu6gy/displaydelight-1.7.0.jar][modrinth_download_link]]
+* Seed Delight
+ - [[https://modrinth.com/mod/seed-delight][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/70AHjgqV/versions/TDZM7AA5/SeedDelight-NeoorForge-1.20.1-1.0.1%20%281%29.jar][modrinth_download_link]]
+* Aspect Alchemy
+ - [[https://modrinth.com/mod/aspect-alchemy][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/VIEeuGIh/versions/w2DYAUDc/aspectalchemy-forge-2.4.0.jar][modrinth_download_link]]
 * Hands-On Delight
  - [[https://modrinth.com/mod/handson-delight][modrinth_modpage]]
  - [[https://cdn.modrinth.com/data/akw8BJFr/versions/8TFTSABE/handson_delight-forge-1.20.1-1.9.2.jar][modrinth_download_link]]
