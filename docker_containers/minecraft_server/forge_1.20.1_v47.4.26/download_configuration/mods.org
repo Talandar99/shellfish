@@ -114,6 +114,9 @@
 ** Mantle (library)
   - [[https://modrinth.com/mod/mantle][modrinth_modpage]]
   - [[https://cdn.modrinth.com/data/Cg6Uc79H/versions/37ccXi7G/Mantle-1.20.1-1.11.117.jar][modrinth_download_link]]
+* Tinkers Delight
+ - [[https://modrinth.com/mod/tinkers-delight][modrinth_modpage]]
+ - [[https://cdn.modrinth.com/data/Y4vhKn2h/versions/VxkkVkcA/Tinkers-Delight-1.20.1FORGE-1.0.6.3.jar][modrinth_download_link]]
 * Tinkers' Compatibility
   - [[https://modrinth.com/mod/tinkers-compatibility][modrinth_modpage]]
   - [[https://cdn.modrinth.com/data/7dqAlUms/versions/rPvJmwfO/tcompat-1.20.1-2.1.0.jar][modrinth_download_link]]
@@ -305,9 +308,6 @@
 * Farmer's Cutting: Quark
  - [[https://modrinth.com/mod/farmers-cutting-quark][modrinth_modpage]] 
  - [[https://cdn.modrinth.com/data/rH2QzhPh/versions/jvk6T2SJ/farmers-cutting-quark-1.0.0.jar][modrinth_download_link]]
-* Tinkers Delight
- - [[https://modrinth.com/mod/tinkers-delight][modrinth_modpage]] 
- - [[https://cdn.modrinth.com/data/Y4vhKn2h/versions/iLTKQrxu/Tinkers-Delight-1.20.1FORGE-2.0.3.jar][modrinth_download_link]]
 * Fruits Delight
  - [[https://modrinth.com/mod/fruits-delight][modrinth_modpage]] 
  - [[https://cdn.modrinth.com/data/g6sbyCTu/versions/E7H5IrKI/fruitsdelight-1.1.3.jar][modrinth_download_link]]
