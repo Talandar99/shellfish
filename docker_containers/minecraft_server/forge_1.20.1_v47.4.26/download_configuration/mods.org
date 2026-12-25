@@ -266,9 +266,6 @@
 * Seed Delight
  - [[https://modrinth.com/mod/seed-delight][modrinth_modpage]]
  - [[https://cdn.modrinth.com/data/70AHjgqV/versions/TDZM7AA5/SeedDelight-NeoorForge-1.20.1-1.0.1%20%281%29.jar][modrinth_download_link]]
-* Aspect Alchemy
- - [[https://modrinth.com/mod/aspect-alchemy][modrinth_modpage]]
- - [[https://cdn.modrinth.com/data/VIEeuGIh/versions/w2DYAUDc/aspectalchemy-forge-2.4.0.jar][modrinth_download_link]]
 * Hands-On Delight
  - [[https://modrinth.com/mod/handson-delight][modrinth_modpage]]
  - [[https://cdn.modrinth.com/data/akw8BJFr/versions/8TFTSABE/handson_delight-forge-1.20.1-1.9.2.jar][modrinth_download_link]]
