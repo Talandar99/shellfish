@@ -1,0 +1,23 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="tt_english_fix"
+version="1.0.0"
+displayName="Tinkers' Thinking English Fix"
+description='''Supplies missing and mistranslated en_us strings for Tinkers' Thinking: Guard items and tool descriptions.'''
+
+[[dependencies.tt_english_fix]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tt_english_fix]]
+modId="tinkers_thinking"
+mandatory=true
+versionRange="[0.1.6,)"
+ordering="AFTER"
+side="BOTH"
