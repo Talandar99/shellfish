@@ -114,9 +114,6 @@
 ** Mantle (library)
   - [[https://modrinth.com/mod/mantle][modrinth_modpage]]
   - [[https://cdn.modrinth.com/data/Cg6Uc79H/versions/37ccXi7G/Mantle-1.20.1-1.11.117.jar][modrinth_download_link]]
-* Tinkers Delight
- - [[https://modrinth.com/mod/tinkers-delight][modrinth_modpage]]
- - [[https://cdn.modrinth.com/data/Y4vhKn2h/versions/VxkkVkcA/Tinkers-Delight-1.20.1FORGE-1.0.6.3.jar][modrinth_download_link]]
 * Tinkers' Compatibility
   - [[https://modrinth.com/mod/tinkers-compatibility][modrinth_modpage]]
   - [[https://cdn.modrinth.com/data/7dqAlUms/versions/rPvJmwfO/tcompat-1.20.1-2.1.0.jar][modrinth_download_link]]
